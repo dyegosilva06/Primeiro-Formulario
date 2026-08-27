@@ -1,0 +1,36 @@
+body {
+    background-color: #b7dca5;
+    font-family: Arial, sans-serif;
+}
+.cadastro {
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.formulario {
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.formulario button,
+.formulario input[type="reset"] {
+    padding: 8px 15px;
+    margin-top: 10px;
+}
